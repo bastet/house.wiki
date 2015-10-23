@@ -12,6 +12,8 @@
 }
 ```
    - Register a new bastet local instance
+ - GET /token
+   - Returns a token string (see PATCH /)
  - PATCH /
    - Body: Signed local IP address
 ```
