@@ -18,9 +18,14 @@
    - Body: Signed local IP address
 ```
 {
-    url: "URL of your bastet server (within the LAN)",
+    payload: "A string, containing JSON data (see below)"
     key: "Public Key (SSH Key?)",
-    signature: "Signature of url field with key"
+    signature: "Signature of blob field with key"
+}
+
+{
+    url: "A URL string, to redirect requests to",
+    token: "The token (see above GET /token) to consume"
 }
 ```
    - Change the binding for the given bastet server (ID by key)
