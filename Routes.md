@@ -5,7 +5,7 @@
  - PUT /
    - Body: Contains public key of this instance
 ```
-{
+BODY {
     key: "Public Key (SSH Key?)",
     invite: "Invite Key (Ask us nicely)",
     url: "URL of your bastet server (within the LAN)",
@@ -17,13 +17,13 @@
  - PATCH /
    - Body: Signed local IP address
 ```
-{
+BODY {
     payload: "A string, containing JSON data (see below)"
     key: "Public Key (SSH Key?)",
     signature: "Signature of blob field with key"
 }
 
-{
+PAYLOAD {
     url: "A URL string, to redirect requests to",
     token: "The token (see above GET /token) to consume"
 }
