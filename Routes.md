@@ -6,11 +6,19 @@
    - Body: Contains public key of this instance
 ```
 {
-    Key: "Public Key (SSH Key?)",
-    Invite: "Invite Key (Ask us nicely)"
+    key: "Public Key (SSH Key?)",
+    invite: "Invite Key (Ask us nicely)",
+    url: "URL of your bastet server (within the LAN)",
 }
 ```
    - Register a new bastet local instance
  - PATCH /
    - Body: Signed local IP address
+```
+{
+    url: "URL of your bastet server (within the LAN)",
+    key: "Public Key (SSH Key?)",
+    signature: "Signature of url field with key"
+}
+```
    - Change the binding for the given bastet server (ID by key)
